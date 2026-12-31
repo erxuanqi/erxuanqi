@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="306" viewBox="0 0 1200 306" role="img" aria-labelledby="title desc">
+  <title id="title">erxuanqi · Psychology, games and tools</title>
+  <desc id="desc">A striped lighthouse on a green headland, a sailboat and an apricot sun.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="306" rx="24"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#cee6dc"/><stop offset="1" stop-color="#ffedce"/>
+    </linearGradient>
+    <pattern id="ripples" width="106" height="27" patternUnits="userSpaceOnUse">
+      <path d="M4 8h30m18 12h17M86 7h9" stroke="#d5eacd" stroke-width="2.4" opacity=".6" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#faf6e9" d="M0 0h1200v306H0z"/>
+    <circle cx="1035" cy="329" r="424" fill="url(#sky)"/>
+    <circle cx="965" cy="131" r="81" fill="#fa915f"/>
+    <path fill="#95b9a4" d="M640 188Q708 145 794 176T960 186Q1046 184 1128 131Q1166 108 1200 112V306H640Z"/>
+    <path fill="#68a8a1" d="M645 194H1200V306H645z"/>
+    <path fill="#ffd898" d="M935 194h61l70 112H889Z" opacity=".48"/>
+    <path fill="url(#ripples)" d="M645 194h555v112H645z"/>
+    <g transform="translate(1058 232)">
+      <path fill="#fff8dd" d="M0 0v-57L-34 0ZM5 0v-40L25 0Z"/>
+      <path fill="#174c44" d="M-40 5H31L20 16H-29Z"/>
+      <path fill="#457f77" d="M-32 20H25L0 26Z"/>
+    </g>
+    <path fill="#377363" d="M615 211Q682 151 751 161C807 169 811 202 878 207Q915 218 793 229L584 264Z"/>
+    <path fill="#1b5045" d="M596 219C706 200 696 259 816 273Q908 281 957 306H370Q536 279 596 219Z"/>
+    <path fill="#fbce88" d="M654 306Q779 269 888 286T1117 289L1200 298V306Z"/>
+    <path fill="#16493e" d="M790 306Q872 294 961 303Q1098 303 1200 263V306Z"/>
+    <g transform="translate(738 81)">
+      <path fill="#fff8de" d="M-12 21H12L22 101H-22Z"/>
+      <path fill="#e76542" d="M-14 37H14L17 56H-17ZM-19 72H19L21 86H-21Z"/>
+      <path fill="#194f45" d="M-21 3L0-16L21 3ZM-17 19H17V24H-17ZM-4 86H4V101H-4Z"/>
+      <path fill="#ffce70" stroke="#194f45" stroke-width="4" d="M-10 4H10V20H-10Z"/>
+      <path fill="none" stroke="#194f45" stroke-width="3" d="M0-22v8"/>
+    </g>
+    <g fill="none" stroke="#214f47" stroke-width="4" stroke-linecap="round">
+      <path d="M810 70q14-3 21 9q2-13 17-17M857 103q10-1 14 8q4-11 14-12M1094 52q11-2 17 8q4-11 16-13"/>
+    </g>
+    <g transform="translate(78 68)" stroke="#e46942" stroke-width="5">
+      <path d="M0-17V17M-17 0H17M-12-12L12 12M-12 12L12-12"/>
+    </g>
+    <text x="113" y="75" fill="#255a4e" font-family="Arial, sans-serif" font-size="20" letter-spacing="4" font-weight="bold">OPEN SOURCE</text>
+    <text x="55" y="185" fill="#134b41" font-family="Georgia, 'Times New Roman', serif" font-size="124" font-weight="bold" letter-spacing="-5">erxuanqi</text>
+    <text x="63" y="248" fill="#295d51" font-family="Arial, sans-serif" font-size="29">Psychology · Games · Tools</text>
+  </g>
+</svg>
